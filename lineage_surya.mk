@@ -16,9 +16,12 @@ $(call inherit-product, device/xiaomi/surya/device.mk)
 # Inherit some common Lineage stuff.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
-# crDroid build flag
-TARGET_ENABLE_BLUR := true
-TARGET_EXCLUDES_AUDIOFX := true
+# Derpfest build flag
+DERPFEST_BUILD_TYPE := Unofficial
+DERPFEST_BUILD_VARIANT := Stable
+TARGET_BOOT_ANIMATION_RES := 1080
+TARGET_INCLUDE_LIVE_WALLPAPERS := false
+TARGET_USES_PICO_GAPPS := true
 
 PRODUCT_NAME := lineage_surya
 PRODUCT_DEVICE := surya
